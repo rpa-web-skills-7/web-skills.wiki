@@ -86,5 +86,5 @@
 
 
 ## 3. 페이지 수정 방법
-1. web-skills > src > data > fundamentals.js 파일에서 수정하고자 하는 부분 검색, 수정
+1. web-skills > src > data > `수정하고자 하는 항목.js` 파일에서 수정하고자 하는 부분 검색, 수정
 2. assets에 있는 관련 폴더 명, 파일 명 수정
