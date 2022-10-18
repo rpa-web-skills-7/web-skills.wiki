@@ -85,4 +85,6 @@
 2. PR시 리뷰와 피드백 이후 이슈 종료 & 브랜치 삭제   
 
 
-
+## 3. 페이지 수정 방법
+1. web-skills > src > data > fundamentals.js 파일에서 수정하고자 하는 부분 검색, 수정
+2. 1depth의 name 수정 시 assets에 있는 관련 폴더 명 수정
